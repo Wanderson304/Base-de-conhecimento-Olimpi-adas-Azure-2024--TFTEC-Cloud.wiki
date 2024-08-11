@@ -4,7 +4,7 @@ Aqui você vai encontrar o mapeamento de erros mais comuns que acontecem em cada
 Explore as soluções de erro de acordo com a fase que você estar competindo <br>
 
 - [Cronograma das olimpíadas](https://github.com/Wanderson304/Base-de-conhecimento-Olimp-adas-Azure-2024--TFTEC-Cloud/issues/3) <br>
-- [Mural de noticiais oficial das Olimpiadas](https://olimpiadas.tftec.com.br/ead/course/olimpiadas-azure-2024/news/) <br>
+- [Mural de noticiais/comunicados oficial das Olimpiadas](https://olimpiadas.tftec.com.br/ead/course/olimpiadas-azure-2024/news/) <br>
 
 =================================================================================
 
