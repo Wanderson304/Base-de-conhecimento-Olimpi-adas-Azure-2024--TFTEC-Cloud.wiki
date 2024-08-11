@@ -3,7 +3,7 @@ Olá pessoal <br>
 Aqui você vai encontrar o mapeamento de erros sobre de cada Fase das **Olimpíadas Azure 2024 TFTEC Cloud** <br>
 Explore as soluções de erro de acordo com a fase que você estar competindo <br>
 
-[[Para ver solução baixar baixar os arquivos em PDF]]
+[[Para ver solução basta baixar o arquivos em PDF do problema]]
 
 [Mural de noticiais oficial das Olimpiadas](https://olimpiadas.tftec.com.br/ead/course/olimpiadas-azure-2024/news/) <br>
 
