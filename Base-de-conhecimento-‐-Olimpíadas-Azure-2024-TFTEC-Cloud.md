@@ -1,0 +1,35 @@
+Olá pessoal <br>
+
+Aqui você vai encontrar o mapeamento de erros sobre de cada Fase das **Olimpíadas Azure 2024 TFTEC Cloud** <br>
+Explore as soluções de erro de acordo com a fase que você estar competindo <br>
+
+[Mural de noticiais oficial das Olimpiadas](https://olimpiadas.tftec.com.br/ead/course/olimpiadas-azure-2024/news/) <br>
+
+**SOLUÇÕES DE ERROS DA FASE 1 - Surfando a Onda do Azure** <br>
+
+[Erro 500 quando vai testar a API](https://github.com/Wanderson304/Base-de-conhecimento-Olimp-adas-Azure-2024--TFTEC-Cloud/issues/1)<br>
+[Erro 500 ao tentar realizar o cadastro de cliente na aplicação](https://github.com/Wanderson304/Base-de-conhecimento-Olimp-adas-Azure-2024--TFTEC-Cloud/issues/2)<br>
+
+**SOLUÇÕES DE ERROS DA FASE 2 - Remando para a Nuvem** <br>
+
+[Aguardando a fase iniciar]()<br>
+
+**SOLUÇÕES DE ERROS DA FASE 3 - A manobra da Migração** <br>
+
+[Aguardando a fase iniciar]()<br>
+
+**SOLUÇÕES DE ERROS DA FASE 4 - O Tictac do DevOps** <br>
+
+[Aguardando a fase iniciar]()<br>
+
+**SOLUÇÕES DE ERROS DA FASE 5 - A manobra** <br>
+
+[Aguardando a fase iniciar]()<br>
+
+
+
+
+
+
+
+
