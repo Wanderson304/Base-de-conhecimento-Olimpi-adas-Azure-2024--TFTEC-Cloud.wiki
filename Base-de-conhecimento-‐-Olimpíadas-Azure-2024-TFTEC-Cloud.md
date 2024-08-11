@@ -5,6 +5,8 @@ Explore as soluções de erro de acordo com a fase que você estar competindo <b
 
 [Mural de noticiais oficial das Olimpiadas](https://olimpiadas.tftec.com.br/ead/course/olimpiadas-azure-2024/news/) <br>
 
+[[Soluções de probelamas por fase]] <br>
+
 **SOLUÇÕES DE ERROS DA FASE 1 - Surfando a Onda do Azure** <br>
 
 [Erro 500 quando vai testar a API](https://github.com/Wanderson304/Base-de-conhecimento-Olimp-adas-Azure-2024--TFTEC-Cloud/issues/1)<br>
