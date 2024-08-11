@@ -6,7 +6,7 @@ Explore as soluções de erro de acordo com a fase que você estar competindo <b
 [Mural de noticiais oficial das Olimpiadas](https://olimpiadas.tftec.com.br/ead/course/olimpiadas-azure-2024/news/) <br>
 
 ==================================================================================
-[[Soluções de probelamas por fase]] <br>
+Soluções de probelamas por fase
 ==================================================================================
 
 **SOLUÇÕES DE ERROS DA FASE 1 - Surfando a Onda do Azure** <br>
