@@ -14,7 +14,7 @@ Explore as soluções de erro de acordo com a fase que você estar competindo <b
 [Erro 500 quando vai testar a API](https://github.com/Wanderson304/Base-de-conhecimento-Olimp-adas-Azure-2024--TFTEC-Cloud/issues/1)<br>
 [Erro 500 ao tentar realizar o cadastro de cliente na aplicação](https://github.com/Wanderson304/Base-de-conhecimento-Olimp-adas-Azure-2024--TFTEC-Cloud/issues/2)<br>
 [Erro 409 ao tentar realizar o cadastro de cliente na aplicação](https://github.com/Wanderson304/Base-de-conhecimento-Olimp-adas-Azure-2024--TFTEC-Cloud/issues/4) <br>
-[Erro 503 ao tentar acessar a aplicação de api, ingresso ou RCM](https://github.com/Wanderson304/Base-de-conhecimento-Olimpi-adas-Azure-2024--TFTEC-Cloud/issues/5) <br>
+[Erro 503 ao tentar acessar a aplicação de API, ingresso ou RCM](https://github.com/Wanderson304/Base-de-conhecimento-Olimpi-adas-Azure-2024--TFTEC-Cloud/issues/5) <br>
 
 **SOLUÇÕES DE ERROS DA FASE 2 - Remando para a Nuvem** <br>
 
