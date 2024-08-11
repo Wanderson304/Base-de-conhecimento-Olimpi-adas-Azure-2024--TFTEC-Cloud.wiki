@@ -1,6 +1,6 @@
-Olá pessoal <br>
+Olá pessoal, <br>
 
-Aqui você vai encontrar o mapeamento de erros sobre de cada Fase das **Olimpíadas Azure 2024 TFTEC Cloud** <br>
+Aqui você vai encontrar o mapeamento de erros mais comuns que acontecem em cada Fase das **Olimpíadas Azure 2024 TFTEC Cloud** <br>
 Explore as soluções de erro de acordo com a fase que você estar competindo <br>
 
 [Mural de noticiais oficial das Olimpiadas](https://olimpiadas.tftec.com.br/ead/course/olimpiadas-azure-2024/news/) <br>
