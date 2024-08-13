@@ -19,6 +19,7 @@ Explore as soluções de erro de acordo com a fase que você estar competindo <b
 **SOLUÇÕES DE ERROS DA FASE 2 - Remando para a Nuvem** <br>
 
 [Erro "O computador remoto ao qual você está tentando de conectar exige autenticação NLA"](https://github.com/Wanderson304/Base-de-conhecimento-Olimpi-adas-Azure-2024--TFTEC-Cloud/issues/6)<br>
+
 [Erro Ao Executar o Comando Start-ADSyncSyncCycle -PolicyType Delta](https://github.com/Wanderson304/Base-de-conhecimento-Olimpi-adas-Azure-2024--TFTEC-Cloud/issues/7) <br>
 
 **SOLUÇÕES DE ERROS DA FASE 3 - A manobra da Migração** <br>
