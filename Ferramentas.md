@@ -20,6 +20,10 @@ Se a propagação está sendo realizada pelo Azure, você deve ver as seguintes 
 
 Se está assim, parabéns! Seu dominio está pronto para uso.
 
+**Comando para forçar a replicação do Entra Connect:**
+
+Start-ADSyncSyncCycle -PolicyType Delta
+
 Outras ferramentas <br>
 
 [bitwarden](https://bitwarden.com/products/personal/) - Gestão de senhas - Vários recursos<br>
