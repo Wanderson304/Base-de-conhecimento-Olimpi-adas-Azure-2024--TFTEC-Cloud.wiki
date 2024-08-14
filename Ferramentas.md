@@ -22,7 +22,11 @@ Se está assim, parabéns! Seu dominio está pronto para uso.
 
 **Comando para forçar a replicação do Entra Connect:**
 
-Start-ADSyncSyncCycle -PolicyType Delta
+_Start-ADSyncSyncCycle -PolicyType Delta_
+
+Comando para testar a migração do DNS:
+
+_nslookup -type=SOA seudominio_
 
 Outras ferramentas <br>
 
