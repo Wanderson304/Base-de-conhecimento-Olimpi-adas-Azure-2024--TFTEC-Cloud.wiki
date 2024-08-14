@@ -16,7 +16,7 @@ _Start-ADSyncSyncCycle -PolicyType Delta_
 
 **2 - Comando para testar a migração do DNS:**
 
-Abra o cmd em modo adm, substitua seudomini, pelo nome do seu dominio, aperte enter. <br>
+Abra o cmd em modo adm, substitua a palavra seudomini, pelo nome do seu dominio, aperte enter. <br>
 O resutado esperado é que retorne o ns do azure. Ex: [[ns2-07.azure-dns.net]] <br>
 
 _nslookup -type=SOA seudominio_
