@@ -27,6 +27,8 @@ Explore as soluções de erro de acordo com a fase que você estar competindo <b
 
 [Erro Não Encontro Opções do Scrum no Devops](https://github.com/Wanderson304/Base-de-conhecimento-Olimpi-adas-Azure-2024--TFTEC-Cloud/issues/8) <br>
 
+[Erro Unable to Install the Synchronization Service - Ao tentar instalar o Azure AD Connect](https://github.com/Wanderson304/Base-de-conhecimento-Olimpi-adas-Azure-2024--TFTEC-Cloud/issues/9) <br>
+
 **SOLUÇÕES DE ERROS DA FASE 3 - A manobra da Migração** <br>
 
 [Aguardando a fase iniciar]()<br>
