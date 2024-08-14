@@ -12,4 +12,4 @@
 **Whats My DNS** - Verificar se o seu DNS está propagando <br>
 - Use após confirmar que seu DNS migrou para o Azure <br>
 
-[Clique aqui para verificar A PROPAGAÇÃO DO SEU dns](https://pt.whatsmydns.me) <br>
+[Clique aqui para verificar a propagação do seu DNS](https://pt.whatsmydns.me) <br>
