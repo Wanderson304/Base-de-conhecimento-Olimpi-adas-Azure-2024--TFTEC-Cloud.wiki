@@ -13,3 +13,11 @@
 - Use após confirmar que seu DNS migrou para o Azure <br>
 
 [Clique aqui para verificar a propagação do seu DNS](https://pt.whatsmydns.me) <br>
+
+Se a propagação está sendo realizada pelo Azure, você deve ver as seguintes informações:
+
+![image](https://github.com/user-attachments/assets/65850b77-4b49-435d-ba8d-c28bafc492d3)
+
+Se está assim, parabéns! Seu dominio está pronto para uso.
+
+
