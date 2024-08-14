@@ -8,18 +8,18 @@
 
 **Comandos e Scripst**
 
-_**Comando para forçar a replicação do Entra Connect:**_
+**1 - Comando para forçar a replicação do Entra Connect:**
 
 Abra o PowerShell em modo adm e execute o mando abaixo: <br>
 
-[[_Start-ADSyncSyncCycle -PolicyType Delta_]]
+_Start-ADSyncSyncCycle -PolicyType Delta_
 
-**_Comando para testar a migração do DNS:_**
+**2 - Comando para testar a migração do DNS:**
 
 Abra o cmd em modo adm, substitua seudomini, pelo nome do seu dominio, aperte enter. <br>
 O resutado esperado é que retorne o ns do azure. Ex: [[ns2-07.azure-dns.net]] <br>
 
-[[_nslookup -type=SOA seudominio_]]
+_nslookup -type=SOA seudominio_
 
 
 
