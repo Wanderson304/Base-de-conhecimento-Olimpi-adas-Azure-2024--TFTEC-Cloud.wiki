@@ -32,4 +32,6 @@ Outras ferramentas <br>
 
 [bitwarden](https://bitwarden.com/products/personal/) - Gestão de senhas - Vários recursos<br>
 
+Ferramenta - MRemote - [Veja aqui](https://github.com/Wanderson304/Base-de-conhecimento-Olimpi-adas-Azure-2024--TFTEC-Cloud/issues/11) <br>
+
 
