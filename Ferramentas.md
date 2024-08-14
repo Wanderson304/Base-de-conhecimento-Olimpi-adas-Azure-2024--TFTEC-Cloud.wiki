@@ -22,6 +22,6 @@ Se está assim, parabéns! Seu dominio está pronto para uso.
 
 Outras ferramentas <br>
 
-[bitwarden](https://bitwarden.com/products/personal/) - Verificar se o seu DNS está propagando diversos recursos<br>
+[bitwarden](https://bitwarden.com/products/personal/) - Gestão de senhas - Vários recursos<br>
 
 
