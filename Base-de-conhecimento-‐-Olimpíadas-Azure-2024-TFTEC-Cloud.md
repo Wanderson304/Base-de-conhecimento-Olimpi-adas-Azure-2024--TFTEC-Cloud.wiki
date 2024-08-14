@@ -29,6 +29,8 @@ Explore as soluções de erro de acordo com a fase que você estar competindo <b
 
 [Erro Unable to Install the Synchronization Service - Ao tentar instalar o Azure AD Connect](https://github.com/Wanderson304/Base-de-conhecimento-Olimpi-adas-Azure-2024--TFTEC-Cloud/issues/9) <br>
 
+[Dica - campo de planning no Azure DevOps](https://github.com/Wanderson304/Base-de-conhecimento-Olimpi-adas-Azure-2024--TFTEC-Cloud/issues/10)  <br>
+
 **SOLUÇÕES DE ERROS DA FASE 3 - A manobra da Migração** <br>
 
 [Aguardando a fase iniciar]()<br>
