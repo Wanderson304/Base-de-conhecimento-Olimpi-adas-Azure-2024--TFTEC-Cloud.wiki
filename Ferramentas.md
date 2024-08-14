@@ -20,4 +20,8 @@ Se a propagação está sendo realizada pelo Azure, você deve ver as seguintes 
 
 Se está assim, parabéns! Seu dominio está pronto para uso.
 
+Outras ferramentas <br>
+
+[bitwarden](https://bitwarden.com/products/personal/) - Verificar se o seu DNS está propagando diversos recursos<br>
+
 
