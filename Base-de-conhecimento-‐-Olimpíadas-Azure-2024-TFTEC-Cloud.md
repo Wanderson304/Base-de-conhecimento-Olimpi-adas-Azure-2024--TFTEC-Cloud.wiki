@@ -41,7 +41,9 @@ Explore as soluções de erro de acordo com a fase que você estar competindo <b
 
 [Erro The following error ocurrend attempting to join the domaim](https://github.com/Wanderson304/Base-de-conhecimento-Olimpi-adas-Azure-2024--TFTEC-Cloud/issues/18) - Solução 01: Realizar Reapply <br>
 
-[Erro "The following error ocurrend attempting to join the domaim"](https://github.com/Wanderson304/Base-de-conhecimento-Olimpi-adas-Azure-2024--TFTEC-Cloud/issues/20) - Solução 02: Reparar FSMO
+[Erro "The following error ocurrend attempting to join the domaim"](https://github.com/Wanderson304/Base-de-conhecimento-Olimpi-adas-Azure-2024--TFTEC-Cloud/issues/20) - Solução 02: Reparar FSMO <br>
+
+[Dica - Resolver o erro "The following error ocurred attempting to join the domain" - de forma automatica](https://github.com/Wanderson304/Base-de-conhecimento-Olimpi-adas-Azure-2024--TFTEC-Cloud/issues/22) <br> 
 
 **SOLUÇÕES DE ERROS DA FASE 4 - O Tictac do DevOps** <br>
 
