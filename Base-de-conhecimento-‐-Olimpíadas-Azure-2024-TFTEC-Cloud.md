@@ -36,6 +36,7 @@ Explore as soluções de erro de acordo com a fase que você estar competindo <b
 **SOLUÇÕES DE ERROS DA FASE 3 - A manobra da Migração** <br>
 
 [Dica - Lista de todos os IPS do ambiente das Olimpiadas](https://github.com/Wanderson304/Base-de-conhecimento-Olimpi-adas-Azure-2024--TFTEC-Cloud/issues/16)<br>
+[Erro 404 ao tentar acessar o portal de Azure DevOps](https://github.com/Wanderson304/Base-de-conhecimento-Olimpi-adas-Azure-2024--TFTEC-Cloud/issues/17) <br>
 
 **SOLUÇÕES DE ERROS DA FASE 4 - O Tictac do DevOps** <br>
 
