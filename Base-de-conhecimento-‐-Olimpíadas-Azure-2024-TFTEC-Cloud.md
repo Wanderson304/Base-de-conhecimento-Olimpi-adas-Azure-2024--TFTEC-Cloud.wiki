@@ -38,6 +38,7 @@ Explore as soluções de erro de acordo com a fase que você estar competindo <b
 [Dica - Lista de todos os IPS do ambiente das Olimpiadas](https://github.com/Wanderson304/Base-de-conhecimento-Olimpi-adas-Azure-2024--TFTEC-Cloud/issues/16)<br>
 [Erro 404 ao tentar acessar o portal de Azure DevOps](https://github.com/Wanderson304/Base-de-conhecimento-Olimpi-adas-Azure-2024--TFTEC-Cloud/issues/17) <br>
 [Erro The following error ocurrend attempting to join the domaim](https://github.com/Wanderson304/Base-de-conhecimento-Olimpi-adas-Azure-2024--TFTEC-Cloud/issues/18) <br>
+[Erro "The following error ocurrend attempting to join the domaim"](https://github.com/Wanderson304/Base-de-conhecimento-Olimpi-adas-Azure-2024--TFTEC-Cloud/issues/20) - Solução 02
 
 **SOLUÇÕES DE ERROS DA FASE 4 - O Tictac do DevOps** <br>
 
