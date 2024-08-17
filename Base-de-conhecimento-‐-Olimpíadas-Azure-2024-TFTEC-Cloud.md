@@ -49,7 +49,7 @@ Explore as soluções de erro de acordo com a fase que você estar competindo <b
 
 [Dica - Adiconar Colunas no Painel do Boards ](https://github.com/Wanderson304/Base-de-conhecimento-Olimpi-adas-Azure-2024--TFTEC-Cloud/issues/25) <br>
 [Erro The subscription 'SUA SUBSCRIPTION ID AQUI' is not allowed to create or update the serverfarm](https://github.com/Wanderson304/Base-de-conhecimento-Olimpi-adas-Azure-2024--TFTEC-Cloud/issues/24) <br>
-[Erro "Object reference not set to an instance of an object" ao tentar usar o Azure App Services](https://github.com/Azure/App-Service-Migration-Assistant/issues/27) <br>
+[Erro "The following location tags were found in applicationHost.config: ingresso" ao tentar usar o Azure App Services](https://github.com/Azure/App-Service-Migration-Assistant/issues/27) <br>
 
 **SOLUÇÕES DE ERROS DA FASE 5 - A manobra** <br>
 
