@@ -47,7 +47,7 @@ Explore as soluções de erro de acordo com a fase que você estar competindo <b
 
 **SOLUÇÕES DE ERROS DA FASE 4 - O Tictac do DevOps** <br>
 
-[Aguardando a fase iniciar]()<br>
+[Estamos mapeando os erros]()<br>
 
 **SOLUÇÕES DE ERROS DA FASE 5 - A manobra** <br>
 
