@@ -51,7 +51,7 @@ Explore as soluções de erro de acordo com a fase que você estar competindo <b
 
 [Erro The subscription 'SUA SUBSCRIPTION ID AQUI' is not allowed to create or update the serverfarm](https://github.com/Wanderson304/Base-de-conhecimento-Olimpi-adas-Azure-2024--TFTEC-Cloud/issues/24) <br>
 
-[Erro "The following location tags were found in applicationHost.config: ingresso" ao tentar usar o Azure App Services](https://github.com/Azure/App-Service-Migration-Assistant/issues/27) <br>
+[Erro "The following location tags were found in applicationHost.config: ingresso" ao tentar usar o Azure App Services](https://learn.microsoft.com/en-us/answers/questions/1119897/error-while-performing-assessment-in-app-service-m) <br>
 
 **SOLUÇÕES DE ERROS DA FASE 5 - A manobra** <br>
 
