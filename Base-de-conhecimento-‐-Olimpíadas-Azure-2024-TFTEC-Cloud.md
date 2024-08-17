@@ -47,6 +47,7 @@ Explore as soluções de erro de acordo com a fase que você estar competindo <b
 
 **SOLUÇÕES DE ERROS DA FASE 4 - O Tictac do DevOps** <br>
 
+[Dica - Adiconar Colunas no Painel do Boards ](https://github.com/Wanderson304/Base-de-conhecimento-Olimpi-adas-Azure-2024--TFTEC-Cloud/issues/25) <br>
 [Erro The subscription 'SUA SUBSCRIPTION ID AQUI' is not allowed to create or update the serverfarm](https://github.com/Wanderson304/Base-de-conhecimento-Olimpi-adas-Azure-2024--TFTEC-Cloud/issues/24) <br>
 
 **SOLUÇÕES DE ERROS DA FASE 5 - A manobra** <br>
