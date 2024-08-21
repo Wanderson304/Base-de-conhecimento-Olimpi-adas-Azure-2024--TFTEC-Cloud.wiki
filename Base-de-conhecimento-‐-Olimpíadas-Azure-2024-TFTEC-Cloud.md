@@ -53,7 +53,7 @@ Explore as soluções de erro de acordo com a fase que você estar competindo <b
 
 [Erro "The following location tags were found in applicationHost.config: ingresso" ao tentar usar o Azure App Services](https://learn.microsoft.com/en-us/answers/questions/1119897/error-while-performing-assessment-in-app-service-m) <br>
 
-**SOLUÇÕES DE ERROS DA FASE 5 - A manobra** <br>
+**SOLUÇÕES DE ERROS DA FASE 5 - A Maratona da Arquitetura Azure** <br>
 
 [Erro 404 após tentar acessar app crm](https://github.com/Wanderson304/Base-de-conhecimento-Olimpi-adas-Azure-2024--TFTEC-Cloud/issues/28) <br>
 
