@@ -61,4 +61,6 @@ Explore as soluções de erro de acordo com a fase que você estar competindo <b
 
 [Erro 500.30 ASP.NET Core App falid to start](https://github.com/Wanderson304/Base-de-conhecimento-Olimpi-adas-Azure-2024--TFTEC-Cloud/issues/30) <br>
 
+[Erro 500 ao testar a API](https://github.com/Wanderson304/Base-de-conhecimento-Olimpi-adas-Azure-2024--TFTEC-Cloud/issues/31) <br>
+
 
