@@ -56,7 +56,9 @@ Explore as soluções de erro de acordo com a fase que você estar competindo <b
 **SOLUÇÕES DE ERROS DA FASE 5 - A manobra** <br>
 
 [Erro 404 após tentar acessar app crm](https://github.com/Wanderson304/Base-de-conhecimento-Olimpi-adas-Azure-2024--TFTEC-Cloud/issues/28) <br>
+
 [Erro autenticação na aplicação CRM não funciona, QUALQUER USUÁRIO DO TENANT CONSEGUE LOGAR, MEMSO QUE NÃO ESTEJA NO GRUPO DE ACESSO criado no Azure AD](https://github.com/Wanderson304/Base-de-conhecimento-Olimpi-adas-Azure-2024--TFTEC-Cloud/issues/29) <br>
+
 [Erro 500.30 ASP.NET Core App falid to start](https://github.com/Wanderson304/Base-de-conhecimento-Olimpi-adas-Azure-2024--TFTEC-Cloud/issues/30) <br>
 
 
