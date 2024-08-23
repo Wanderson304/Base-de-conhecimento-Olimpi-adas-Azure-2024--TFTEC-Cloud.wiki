@@ -67,4 +67,6 @@ Explore as soluções de erro de acordo com a fase que você estar competindo <b
 
 [Erro Criação do Web Logic App - Travamento da tela ao tentar lista o folder Assets](https://github.com/Wanderson304/Base-de-conhecimento-Olimpi-adas-Azure-2024--TFTEC-Cloud/issues/33) - [[EM ALTA]]<br>
 
+[Dica - Emitir Certificado de participação]() <br>
+
 
